@@ -30,7 +30,7 @@ def page(lang,nom,titre,sous,corps):
 m=f'<a href="mailto:{MAIL}">{MAIL}</a>'
 APPLE_EN="https://www.apple.com/legal/privacy/"; EULA="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
 
-page("en","index","Widgets for every part of your day","Rovni brings widgets to your iPhone and iPad Home Screen and Lock Screen: time, weather, activity, music, calendar and more.",f'''
+page("en","index","Widgets for every part of your day","Rovni brings widgets to your iPhone Home Screen and Lock Screen: time, weather, activity, music, calendar and more.",f'''
 <h2>Made to be looked at</h2>
 <p>Pick a collection, choose a color, and add the widget to your Home Screen. Buttons on many widgets work right there, without opening the app: log a glass of water, check off a reminder, start a timer or play a quick game.</p>
 <h2>Your data stays with you</h2>
@@ -38,7 +38,7 @@ page("en","index","Widgets for every part of your day","Rovni brings widgets to 
 <h2>Need a hand?</h2>
 <p><a href="support.html">See the answers to common questions</a>, or write to {m}.</p>
 ''')
-page("fr","index","Des widgets pour chaque moment de ta journée","Rovni pose des widgets sur l’écran d’accueil et l’écran verrouillé de ton iPhone et de ton iPad : heure, météo, activité, musique, calendrier et bien d’autres.",f'''
+page("fr","index","Des widgets pour chaque moment de ta journée","Rovni pose des widgets sur l’écran d’accueil et l’écran verrouillé de ton iPhone : heure, météo, activité, musique, calendrier et bien d’autres.",f'''
 <h2>Faits pour être regardés</h2>
 <p>Choisis une collection, une couleur, puis pose le widget sur ton écran d’accueil. Beaucoup de widgets ont des boutons qui marchent sur place, sans ouvrir l’app : ajouter un verre d’eau, cocher un rappel, lancer un minuteur ou jouer une partie.</p>
 <h2>Tes données restent chez toi</h2>
